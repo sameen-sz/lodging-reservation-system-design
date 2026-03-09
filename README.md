@@ -25,7 +25,7 @@ The project was designed to manage guest accounts and their associated accommoda
 
 ## Full Document
 
-[View the Software Design Document](docs/Lodging_Reservation_SDD.pdf)
+[View the Software Design Document](docs/lodging_reservation_SDD.pdf)
 
 ## Notes
 
